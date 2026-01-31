@@ -1,0 +1,2 @@
+# Betpot
+Betpot testnet
